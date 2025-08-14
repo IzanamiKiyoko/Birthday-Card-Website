@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Website</title>
+    <link href="./css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <audio id="birthdayMusic" autoplay loop>
+        <source src="./audio/Teegesellschaft of the Hexenzirkel.mp3" type="audio/ogg">
+        Trình duyệt của bạn không hỗ trợ âm thanh rồi nè 🥲
+    </audio>
+    <audio id="clickSound" src="./audio/button_sound.mp3" preload="auto"></audio>
+    <audio id="clickSound2" src="./audio/sound_star.mp3" preload="auto"></audio>
+    <audio id="clickSound3" src="./audio/Confetti1.mp3" preload="auto"></audio>
+    <audio id="clickSound4" src="./audio/Confetti2.mp3" preload="auto"></audio>
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="hero">
+            <div class="hero-content">
+                <div class="hero-image">
+                    🎂
+                    <div class="sparkle">✨</div>
+                </div>
+                <h1 class="hero-title">Chúc mừng sinh nhật Kim Yến</h1>
+                <p class="hero-subtitle">🎉 Kỉ niệm một năm tuyệt vời 🎂</p>
+                <div class="badges">
+                    <div class="badge badge-pink">
+                        🎉 Party Time
+                    </div>
+                    <div class="badge badge-purple">
+                        🎁 Special Day
+                    </div>
+                </div>
+                <button id="goWish" class="continue-btn" onclick="goWish()">Tiếp tục</button>
+            </div>
+        </div>
+
+        <!-- Story Cards -->
+        <div class="story-section">
+            <div class="story-card-container" id="wishCardContainer">
+                <div class="story-photo-left" onclick="openModal('./images/img3.jpg?height=320&width=480')">
+                    <img src="./images/img3.jpg" width="320" height="480" alt="Birthday cake with candles">
+                </div>
+                <div class="story-photo-right" onclick="openModal('./images/img2.jpg?height=320&width=480')">
+                    <img src="./images/img2.jpg" alt="Colorful birthday balloons">
+                </div>
+                <div class="story-card">
+                    <div class="story-icon">🎂</div>
+                    <h2 class="story-title">THIỆP CHÚC MỪNG SINH NHẬT MẸ YÊU</h2>
+                    <p class="story-content container2" id="container2"></p>
+                    <button id="goStory1" class="continue-btn" onclick="goStory1()">Tiếp tục câu chuyện</button>
+                </div>
+            </div>
+
+            <div class="story-card-container" id="story1CardContainer">
+                <div class="story-photo-left" onclick="openModal('./images/img4.jpg?height=320&width=480')">
+                    <img src="./images/img4.jpg" width="320" height="480" alt="Birthday cake with candles">
+                </div>
+                <div class="story-photo-right" onclick="openModal('./images/img5.jpg?height=320&width=480')">
+                    <img src="./images/img5.jpg" alt="Colorful birthday balloons">
+                </div>
+                <div class="story-card">
+                    <div class="story-icon">✈︎</div>
+                    <h2 class="story-title">GỬI MẸ YÊU TỪ HỒ TRÀM</h2>
+                    <p class="story-content container2" id="container3"></p>
+                    <button id="goStory2" class="continue-btn" onclick="goStory2()">Tiếp tục câu chuyện</button>
+                </div>
+            </div>
+
+            <div class="story-card-container" id="story2CardContainer">
+                <div class="story-photo-left" onclick="openModal('./images/img6.jpg?height=320&width=480')">
+                    <img src="./images/img6.jpg" width="320" height="480" alt="Birthday cake with candles">
+                </div>
+                <div class="story-photo-right" onclick="openModal('./images/img8.jpg?height=320&width=480')">
+                    <img src="./images/img8.jpg" alt="Colorful birthday balloons">
+                </div>
+                <div class="story-card">
+                    <div class="story-icon">🎋</div>
+                    <h2 class="story-title">NHỚ VỀ TẾT 2025</h2>
+                    <p class="story-content container2" id="container4"></p>
+                    <button id="goStory3" class="continue-btn" onclick="goStory3()">Tiếp tục câu chuyện</button>
+                </div>
+            </div>
+            <div class="story-card-container" id="story3CardContainer">
+                <div class="story-photo-left" onclick="openModal('./images/img.jpg?height=320&width=480')">
+                    <img src="./images/img.jpg" width="320" height="480" alt="Birthday cake with candles">
+                </div>
+                <div class="story-photo-right" onclick="openModal('./images/img9.jpg?height=320&width=480')">
+                    <img src="./images/img9.jpg" alt="Colorful birthday balloons">
+                </div>
+                <div class="story-card">
+                    <div class="story-icon">🛥️</div>
+                    <h2 class="story-title">NHỚ VỀ HÀNH TRÌNH BIỂN XANH</h2>
+                    <p class="story-content container2" id="container5"></p>
+                    <button id="goStory4" class="continue-btn" onclick="goStory4()">Tiếp tục câu chuyện</button>
+                </div>
+            </div>
+
+            <div class="story-card-container" id="story4CardContainer">
+                <div class="story-photo-left" onclick="openModal('./images/img10.jpg?height=320&width=480')">
+                    <img src="./images/img10.jpg" width="320" height="480" alt="Birthday cake with candles">
+                </div>
+                <div class="story-photo-right" onclick="openModal('./images/img11.jpg?height=320&width=480')">
+                    <img src="./images/img11.jpg" alt="Colorful birthday balloons">
+                </div>
+                <div class="story-card">
+                    <div class="story-icon">💌</div>
+                    <h2 class="story-title">KẾT LỜI CHO CHIẾC THIỆP SINH NHẬT</h2>
+                    <p class="story-content container2" id="container6"></p>
+                    <button id="goStory5" class="continue-btn" onclick="slide_album()">Kết thúc câu chuyện</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Birthday Memories -->
+        <div class="memories-section" id="memoriesSection">
+            <h2 class="memories-title">Birthday Memories 📸</h2>
+            <div class="memories-scroll">
+                <div class="memories-container">
+                    <div class="memory-item">
+                        <img src="./images/img.jpg" alt="Birthday party celebration">
+                    </div>
+                    <div class="memory-item">
+                        <img src="./images/img1.jpg" alt="Birthday party celebration">
+                    </div>
+                    <div class="memory-item">
+                        <img src="./images/img2.jpg" alt="Birthday party celebration">
+                    </div>
+                    <div class="memory-item">
+                        <img src="./images/img3.jpg" alt="Birthday party celebration">
+                    </div>
+                    <div class="memory-item">
+                        <img src="./images/img4.jpg" alt="Birthday party celebration">
+                    </div>
+                    <div class="memory-item">
+                        <img src="./images/img5.jpg" alt="Birthday party celebration">
+                    </div>
+                    <div class="memory-item">
+                        <img src="./images/img6.jpg" alt="Birthday party celebration">
+                    </div>
+                    <div class="memory-item">
+                        <img src="./images/img7.jpg" alt="Birthday party celebration">
+                    </div>
+                    <div class="memory-item">
+                        <img src="./images/img8.jpg" alt="Birthday party celebration">
+                    </div>
+                    <div class="memory-item">
+                        <img src="./images/img9.jpg" alt="Birthday party celebration">
+                    </div>
+                    <div class="memory-item">
+                        <img src="./images/img10.jpg" alt="Birthday party celebration">
+                    </div>
+                    <div class="memory-item">
+                        <img src="./images/img11.jpg" alt="Birthday party celebration">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wish List -->
+        <div class="wishlist-section" id="wishlistSection">
+            <div class="wishlist-card">
+                <h2 class="wishlist-title">
+                    ⭐ Lời chúc sinh nhật
+                </h2>
+
+                <div class="wishes-list" id="wishesList">
+                    <div class="wish-item">
+                        <div class="wish-content">
+                            <div class="wish-name">Phụng xinh đẹp dễ thương ^^</div>
+                            <div class="wish-description">Chúc dì Sương sinh nhật vui vẻ, 1 ngày lượm được cọc tiền, 1
+                                tuần lượm được túi tiền, 1 tháng lượm được va li tiền, cả năm ôm tiền mà ngủ nha hehe.
+                                Chúc dì Sương có thật nhiều sức khỏe và niềm vui nữa.</div>
+                        </div>
+                    </div>
+                    <div class="wish-item">
+                        <div class="wish-content">
+                            <div class="wish-name">Cậu Tâm</div>
+                            <div class="wish-description">Chúc mừng sinh nhật bình an và hạnh phúc</div>
+                        </div>
+                    </div>
+                    <div class="wish-item">
+                        <div class="wish-content">
+                            <div class="wish-name">An</div>
+                            <div class="wish-description">Con chúc dì Sương tuổi mới đón nhận nhiều tin vui, sức khoẻ
+                                dồi dào và gia đình hạnh phúc!!! ☺️🎉🎉</div>
+                        </div>
+                    </div>
+                    <div class="wish-item">
+                        <div class="wish-content">
+                            <div class="wish-name">Vân</div>
+                            <div class="wish-description">Chúc chị yêu Sn vui vẻ</div>
+                        </div>
+                    </div>
+                    <div class="wish-item">
+                        <div class="wish-content">
+                            <div class="wish-name">Duy</div>
+                            <div class="wish-description">Chúc mừng sinh nhật mẹ yêu! Cảm ơn mẹ vì những hy sinh thầm
+                                lặng, con luôn cảm thấy tự hào khi là con của mẹ. Con chúc mẹ có thật nhiều sửc khỏe và
+                                thật nhiều niềm vui</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scroll-hint">↑ Trượt để xem các lời chúc ↓</div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footer-content">
+                <p class="footer-text">✨ Made with love for a special celebration ✨</p>
+                <div class="footer-emojis">🎂🎉🎈🎁🌟</div>
+            </div>
+        </div>
+
+        <!-- Modal -->
+        <div class="modal" id="imageModal" onclick="closeModal()">
+            <div class="modal-content">
+                <img class="modal-image" id="modalImage" src="/placeholder.svg" alt="Enlarged photo">
+                <button class="modal-close" onclick="closeModal()">✕</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script type="module" src="./js/chuc.js"></script>
+    <script src="./js/album_memories.js"></script>
+    <script src="./js/music.js"></script>
+</body>
+
+</html>
